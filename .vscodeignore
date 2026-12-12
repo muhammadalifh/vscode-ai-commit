@@ -1,7 +1,53 @@
 .vscode-test/
 *.vsix
-.env
 src/
 .gitignore
 tsconfig.json
 vsc-extension-quickstart.md
+
+# Editor metadata and the extension test harness
+.vscode/**
+.vscode-test/**
+
+# Local dev/test scripts. `scripts/` is gitignored, so these files exist only
+# on a developer machine and must still be kept out of the .vsix.
+scripts/**
+out/test/**
+**/*.test.js
+**/*.spec.js
+**/*.map
+
+# Environment files, secrets, and credentials
+.env
+.env.*
+**/.env
+**/.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.cert
+id_rsa
+id_rsa.pub
+credentials.json
+secrets/**
+**/*.secret
+
+# Temp files, logs, and caches
+*.log
+*.tmp
+*.temp
+*.swp
+*~
+**/.DS_Store
+**/Thumbs.db
+.eslintcache
+coverage/**
+.nyc_output/**
+tmp/**
+temp/**
+**/.cache/**
+
+# Developer-only docs. The marketplace package keeps README.md, CHANGELOG.md, and LICENSE.
+README_DEV.md
+PUBLISHING.md
