@@ -2,6 +2,18 @@
 
 All notable changes to the "AI Commit Message Generator" extension will be documented in this file.
 
+## [1.4.2] - 2026-12-12
+
+### 🐛 Fixed
+- **VSIX packaging**: Local-only files are no longer bundled into the published extension package
+  - Exclude `scripts/**`, including local developer utilities that are gitignored but were still packaged
+  - Exclude `.env*` files, credential/secret filenames, and temporary or log files
+  - Exclude editor metadata, compiled tests, source maps, and developer-only docs from the `.vsix`
+
+**Full Changelog**: https://github.com/muhammadalifh/vscode-ai-commit/compare/v1.4.1...v1.4.2
+
+---
+
 ## [1.4.1] - 2026-02-26
 
 ### 🐛 Fixed
